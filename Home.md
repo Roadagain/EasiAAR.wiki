@@ -6,5 +6,6 @@
 取り敢えずの目的は艦これでイベントの戦闘中とかに戦闘詳報を書くこと
 
 ## 名前の由来
-Easier AAR (After Action Report)
+**Easier AAR (After Action Report)**
+
 我ながらナイスなセンス
